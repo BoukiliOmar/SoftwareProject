@@ -1,0 +1,13 @@
+{ "data": [
+  { "hotelId": "lp1", "roomTypes": [
+      { "offerId": "o1", "offerRetailRate": { "amount": 360.00, "currency": "EUR" },
+        "rates": [ { "retailRate": { "total": [ { "amount": 360.00, "currency": "EUR" } ] } } ] },
+      { "offerId": "o2", "rates": [
+          { "retailRate": { "total": [ { "amount": 150.00, "currency": "EUR" } ] } },
+          { "retailRate": { "total": [ { "amount": 150.00, "currency": "EUR" } ] } } ] }
+  ] },
+  { "hotelId": "lp2", "roomTypes": [
+      { "offerId": "o3", "offerRetailRate": { "amount": 900.00, "currency": "EUR" } }
+  ] },
+  { "hotelId": "unknown", "roomTypes": [ { "offerRetailRate": { "amount": 1.00, "currency": "EUR" } } ] }
+] }

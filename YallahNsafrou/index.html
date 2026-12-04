@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yallah Nsafro — Where Will Your Next Story Take You?</title>
+<meta name="description" content="Yallah Nsafro is a global AI-powered travel planning platform, born in Morocco. Know your destination, or know your budget — we'll take care of the journey.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+</head>
+<body>
+
+<div id="preloader" aria-hidden="true">
+  <div class="pre-inner"><span class="pre-logo">Yallah <em>Nsafro</em></span><span class="pre-bar"><span></span></span><small>Preparing your journey…</small></div>
+</div>
+
+<!-- ══════════ NAVIGATION ══════════ -->
+<header id="siteNav">
+  <a class="logo" href="index.html">Yallah <em>Nsafro</em><span class="logo-star">✦</span></a>
+  <nav id="navLinks">
+    <a href="index.html#inspiration">Discover</a>
+    <a href="plan.html">Plan My Trip</a>
+    <a href="explore.html">Explore with Budget</a>
+    <a href="journeys.html">My Journeys</a>
+  </nav>
+  <div class="nav-right">
+    <button id="authBtn" class="btn btn-nav" type="button">Sign In</button>
+    <button id="burger" class="burger" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero" id="top">
+    <img class="hero-img" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600&auto=format&fit=crop" alt="Traveller above a mountain valley at golden hour">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="hero-label">AI-powered travel planning — 2026</p>
+      <h1>Where will your next story take you?</h1>
+      <p class="hero-sub">Dream of a destination. Set your budget. We'll take care of the journey.</p>
+      <div class="hero-cta">
+        <a class="btn btn-terra btn-big" href="plan.html">Plan My Trip</a>
+        <a class="btn btn-light btn-big" href="explore.html">Explore with My Budget</a>
+      </div>
+      <p class="hero-note">Two ways to travel: know your destination, or know your budget.</p>
+    </div>
+  </section>
+
+  <!-- ══════════ MARQUEE ══════════ -->
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>Paris ✦ Tokyo ✦ Lisbon ✦ New York ✦ Bali ✦ Cape Town ✦ Rio ✦ Sydney ✦ Rome ✦ Dubai ✦&nbsp;</span>
+    <span>Paris ✦ Tokyo ✦ Lisbon ✦ New York ✦ Bali ✦ Cape Town ✦ Rio ✦ Sydney ✦ Rome ✦ Dubai ✦&nbsp;</span>
+  </div></div>
+
+  <!-- ══════════ TWO PATHS ══════════ -->
+  <section class="section" id="paths">
+    <div class="section-head reveal">
+      <span class="kicker">Start here</span>
+      <h2>Two doors. <em>One world.</em></h2>
+    </div>
+    <div class="paths">
+      <a class="path-card" href="plan.html">
+        <span class="kicker">I know where I want to go</span>
+        <h3>Plan My Trip</h3>
+        <p>Pick your destination and dates, tell us who's travelling, your budget and what you love — and we'll build a complete journey: flights, stays and a day-by-day plan that fits your wallet.</p>
+        <span class="linklike">Start planning →</span>
+      </a>
+      <a class="path-card" href="explore.html">
+        <span class="kicker">I know how much I can spend</span>
+        <h3>Explore with My Budget</h3>
+        <p>Start from your budget instead. Tell us what you can spend and how long you have, and we'll show you every destination in the world that fits — priced, compared and ready to plan.</p>
+        <span class="linklike">Find my destination →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ══════════ INSPIRATION ══════════ -->
+  <section class="section" id="inspiration">
+    <div class="section-head reveal">
+      <span class="kicker">Inspiration</span>
+      <h2>Your budget. <em>A world of possibilities.</em></h2>
+      <p>Every corner of the planet, one tap away. Filter by continent, tap a destination for its story, and tap ♡ to keep it in My Journeys.</p>
+    </div>
+    <div class="chips" id="continentChips" role="group" aria-label="Filter by continent">
+      <button class="chip active" data-continent="All" type="button">All</button>
+      <button class="chip" data-continent="Europe" type="button">Europe</button>
+      <button class="chip" data-continent="Asia" type="button">Asia</button>
+      <button class="chip" data-continent="Africa" type="button">Africa</button>
+      <button class="chip" data-continent="North America" type="button">North America</button>
+      <button class="chip" data-continent="South America" type="button">South America</button>
+      <button class="chip" data-continent="Oceania" type="button">Oceania</button>
+    </div>
+    <div id="inspGrid" class="insp-grid"></div>
+  </section>
+
+  <!-- ══════════ STORIES ══════════ -->
+  <section class="section section-sand" id="stories">
+    <div class="section-head reveal">
+      <span class="kicker">Travel Inspiration</span>
+      <h2>Not just places. <em>Stories.</em></h2>
+    </div>
+    <div id="articleGrid" class="story-grid"></div>
+  </section>
+
+  <!-- ══════════ NEWSLETTER ══════════ -->
+  <section class="section newsletter reveal">
+    <span class="kicker">The Caravan Post</span>
+    <h2>One story, every Friday.<br><em>No noise, just the world.</em></h2>
+    <form id="newsForm" class="news-form">
+      <input id="newsEmail" type="email" placeholder="your@email.com" aria-label="Email address">
+      <button class="btn btn-dark" type="submit">Join the caravan</button>
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div><a class="logo light" href="index.html">Yallah <em>Nsafro</em><span class="logo-star">✦</span></a>
+      <p>A global travel-planning platform, born in Morocco. Tell us where you dream of going — or what you can spend — and we craft the journey: flights, stays and days that read like stories.</p></div>
+    <div><h4>Explore</h4><a href="index.html#inspiration">Discover</a><a href="plan.html">Plan My Trip</a><a href="explore.html">Explore with Budget</a><a href="journeys.html">My Journeys</a></div>
+    <div><h4>Company</h4><a href="index.html#stories">Our journal</a><a href="index.html#paths">About</a></div>
+    <div><h4>Good to know</h4><p>Prices are demo estimates unless marked “Live”. Signed-in travelers get live flight (Duffel) and hotel (LiteAPI) prices when the backend has API keys. Nothing is bookable yet.</p></div>
+  </div>
+  <p class="foot-base">© 2026 Yallah Nsafro</p>
+</footer>
+
+<div id="modal" class="modal-wrap"><div id="modalCard" class="modal-card"></div></div>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

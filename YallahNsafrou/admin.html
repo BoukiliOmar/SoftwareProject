@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User administration — Yallah Nsafro</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+</head>
+<body>
+
+<div id="preloader" aria-hidden="true">
+  <div class="pre-inner"><span class="pre-logo">Yallah <em>Nsafro</em></span><span class="pre-bar"><span></span></span><small>Preparing your journey…</small></div>
+</div>
+
+<!-- ══════════ NAVIGATION ══════════ -->
+<header id="siteNav">
+  <a class="logo" href="index.html">Yallah <em>Nsafro</em><span class="logo-star">✦</span></a>
+  <nav id="navLinks">
+    <a href="index.html#inspiration">Discover</a>
+    <a href="plan.html">Plan My Trip</a>
+    <a href="explore.html">Explore with Budget</a>
+    <a href="journeys.html">My Journeys</a>
+  </nav>
+  <div class="nav-right">
+    <button id="authBtn" class="btn btn-nav" type="button">Sign In</button>
+    <button id="burger" class="burger" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main class="page-main">
+
+  <section class="page-hero">
+    <span class="kicker">Administration</span>
+    <h1>Users &amp; <em>roles.</em></h1>
+    <p>Who can do what on Yallah Nsafro. Every change is checked on the server and written to the audit trail.</p>
+  </section>
+
+  <section class="section admin">
+    <div id="adminGate" class="empty-state">
+      <h3>Checking your access…</h3>
+    </div>
+
+    <div id="adminPanel" hidden>
+      <div class="admin-roles" id="roleLegend"></div>
+
+      <div class="admin-head">
+        <h3 class="r-h">Accounts</h3>
+        <input id="userFilter" class="admin-filter" type="search" placeholder="Filter by name, email or role" aria-label="Filter accounts">
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Last login</th><th></th></tr></thead>
+          <tbody id="userRows"></tbody>
+        </table>
+      </div>
+
+      <div id="auditWrap" hidden>
+        <h3 class="r-h">Audit trail <small>(latest 200 events)</small></h3>
+        <div class="admin-table-wrap">
+          <table class="admin-table admin-audit">
+            <thead><tr><th>When</th><th>Event</th><th>By</th><th>Account</th><th>IP</th><th>Detail</th></tr></thead>
+            <tbody id="auditRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div><a class="logo light" href="index.html">Yallah <em>Nsafro</em><span class="logo-star">✦</span></a>
+      <p>A global travel-planning platform, born in Morocco. Tell us where you dream of going — or what you can spend — and we craft the journey: flights, stays and days that read like stories.</p></div>
+    <div><h4>Explore</h4><a href="index.html#inspiration">Discover</a><a href="plan.html">Plan My Trip</a><a href="explore.html">Explore with Budget</a><a href="journeys.html">My Journeys</a></div>
+    <div><h4>Company</h4><a href="index.html#stories">Our journal</a><a href="index.html#paths">About</a></div>
+    <div><h4>Good to know</h4><p>Prices are demo estimates unless marked “Live”. Signed-in travelers get live flight (Duffel) and hotel (LiteAPI) prices when the backend has API keys. Nothing is bookable yet.</p></div>
+  </div>
+  <p class="foot-base">© 2026 Yallah Nsafro</p>
+</footer>
+
+<div id="modal" class="modal-wrap"><div id="modalCard" class="modal-card"></div></div>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="js/main.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

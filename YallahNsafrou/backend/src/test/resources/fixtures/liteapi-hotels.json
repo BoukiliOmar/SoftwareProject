@@ -1,5 +1,0 @@
-{ "data": [
-  { "id": "lp1", "name": "Hotel Lumiere", "address": "12 Rue Exemple, Paris", "stars": 3 },
-  { "id": "lp2", "name": "Grand Hotel Test", "address": "1 Avenue Test, Paris", "stars": 5 },
-  { "id": "lp3", "name": "No Rates Inn", "address": "", "stars": null }
-] }
